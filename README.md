@@ -20,6 +20,6 @@ Docker Composeを用いてコンテナを構築しました。<br>
 1. *.env.example* をコピーして *.env* を作成
 2. 必要に応じて *.env* の設定値を変更
 3. 以下コマンドを実行
-```
+```bash
 docker compose up -d
 ```
